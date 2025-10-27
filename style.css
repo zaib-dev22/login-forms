@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins';
+    box-sizing: border-box;
+}
+
+body{
+    background: #2980b9 ;
+
+}
+.container{
+    max-width: 440px;
+    padding: 0 20px;
+    margin: 170px auto;
+
+}
+.form{
+    width: 100%;
+    background-color: #fff;
+    border-radius: 5px ;
+    box-shadow: 2px 2px 8px  #0a3654  ;
+
+}
+.form .title{
+    line-height: 80px;
+    display: flex;
+    justify-content: center;
+    background: #2276ae;
+    border-radius: 5px 5px 0 0;
+     font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+.form form{
+    padding: 30px 25px 25px 25px;
+}
+.form form .row{
+    height: 45px;
+    position: relative;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+.form form .row input{
+    height: 100%;
+    width: 100%;
+    padding-left: 60px;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+    font-size: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+
+}
+.form form .row input::placeholder{
+    color: #999;
+}
+form .row input:focus{
+    border-color: #2276ae;
+    box-shadow: 0 0 12px rgba(34, 188,174, 0.4);
+    outline: none;
+}
+
+.form form .row i{
+    position: absolute;
+    width: 47px;
+    height: 100%;
+    background: #2276ae;
+    border: 1px solid #2276ae ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:#fff ;
+    border-radius:  5px 0 0 5px;
+}
+.form form .button input{
+    padding-left: .0px;
+    background: #2276ae;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500 ;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+ form .button input:hover{
+ background-color: #0a3654;
+   transform: scale(1.02);
+}
+.form form .button .pass{
+    margin-bottom: 10px;
+}
+.form form .button .pass a{
+    text-decoration: none;
+    color: #2276ae;
+    font-size: 14px;
+    font-weight : 400;
+}
+.form .sginup_link{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    font-size: 12px ;
+}
+.form .sginup_link a{
+    color: #2276ae;
+    font-weight: 600;
+    text-decoration: none;
+    margin-left: 5px;
+
+}
+
+
+
+
+
